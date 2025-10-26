@@ -1,14 +1,29 @@
-| Name    | Method | Route                                   | Description |
-|---------|--------|-----------------------------------------|-------------|
-| Signup  | POST   | http://localhost:3058/users/signup      |             |
-| Login   | POST   | http://localhost:3058/users/login       |             |
-| logout  | POST   | http://localhost:3058/users/logout      |             |
-| profile | GET    | http://localhost:3058/users/profile     |             |
+## 🚀 Live API Base URL (Backend Hosted on Render)
+https://tasks-management-teso.onrender.com
 
+---
 
+### 🔐 User Authentication APIs
 
-| Name    | Method | Route                                         | Description |
-|---------|--------|-----------------------------------------------|-------------|
-| GET     | GET    | http://localhost:3058/tasks/get               |             |
-| INSERT  | POST   | http://localhost:3058/tasks/insert            |             |
-| Delete  | DELETE | http://localhost:3058/tasks/68fe435699f6da53a846be30 |        |
+| Name    | Method | Route                                                            | Description                 |
+|---------|--------|------------------------------------------------------------------|-----------------------------|
+| Signup  | POST   | https://tasks-management-teso.onrender.com/users/signup         | Register a new user         |
+| Login   | POST   | https://tasks-management-teso.onrender.com/users/login          | Login user & get token      |
+| Logout  | POST   | https://tasks-management-teso.onrender.com/users/logout         | Logout user                 |
+| Profile | GET    | https://tasks-management-teso.onrender.com/users/profile        | Get logged-in user details  |
+
+---
+
+### ✅ Task APIs (Protected Routes)
+
+| Name     | Method | Route                                                                 | Description                     |
+|----------|--------|------------------------------------------------------------------------|----------------------------------|
+| Get Tasks| GET    | https://tasks-management-teso.onrender.com/tasks/get                  | Fetch all user tasks           |
+| Insert   | POST   | https://tasks-management-teso.onrender.com/tasks/insert               | Create a new task              |
+| Delete   | DELETE | https://tasks-management-teso.onrender.com/tasks/delete/:id           | Delete a task by ID           |
+
+---
+
+### 🔧 Note
+
+These task routes require **JWT authentication**. Send your token in headers:
